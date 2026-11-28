@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 11 1" preserveAspectRatio="none" width="880" height="4">
+  <!-- Cube-sticker stripe from bengottschalk.com's header: mostly blue and green. -->
+  <rect x="0" width="4" height="1" fill="#0051BA"/>
+  <rect x="4" width="1" height="1" fill="#C41E3A"/>
+  <rect x="5" width="1" height="1" fill="#FFD500"/>
+  <rect x="6" width="4" height="1" fill="#009E60"/>
+  <rect x="10" width="1" height="1" fill="#FF5800"/>
+</svg>
