@@ -33,18 +33,18 @@ Away from work I compete in speedcubing and help run competitions as a WCA Deleg
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,py,dart,cpp,c&theme=dark" />
-    <img src="https://skillicons.dev/icons?i=ts,js,py,dart,cpp,c&theme=light" alt="Languages: TypeScript, JavaScript, Python, Dart, C++, C" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Cdart%2Ccpp%2Cc&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Cdart%2Ccpp%2Cc&theme=light" alt="Languages: TypeScript, JavaScript, Python, Dart, C++, C" />
   </picture>
   <br />
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs,react,tailwind,nodejs,express,flutter&theme=dark" />
-    <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,nodejs,express,flutter&theme=light" alt="Frameworks: Next.js, React, Tailwind CSS, Node.js, Express, Flutter" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs%2Creact%2Ctailwind%2Cnodejs%2Cexpress%2Cflutter&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=nextjs%2Creact%2Ctailwind%2Cnodejs%2Cexpress%2Cflutter&theme=light" alt="Frameworks: Next.js, React, Tailwind CSS, Node.js, Express, Flutter" />
   </picture>
   <br />
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=supabase,firebase,aws,gcp,git&theme=dark" />
-    <img src="https://skillicons.dev/icons?i=supabase,firebase,aws,gcp,git&theme=light" alt="Platforms: Supabase, Firebase, AWS, Google Cloud, Git" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=supabase%2Cfirebase%2Caws%2Cgcp%2Cgit&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=supabase%2Cfirebase%2Caws%2Cgcp%2Cgit&theme=light" alt="Platforms: Supabase, Firebase, AWS, Google Cloud, Git" />
   </picture>
 </p>
 
