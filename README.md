@@ -1,11 +1,11 @@
 <h1 align="center">Hi, I'm Benjamin Gottschalk 👋</h1>
-<p align="center"><b>Software Engineer</b> · mobile, backend &amp; security</p>
+<p align="center"><b>Software Developer</b> at Shadybrook Lumber Products</p>
 
 <p align="center">
   <a href="http://www.bengottschalk.com"><img src="https://img.shields.io/badge/Website-bengottschalk.com-0891b2?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
   <a href="https://www.linkedin.com/in/benjgottschalk"><img src="https://img.shields.io/badge/LinkedIn-benjgottschalk-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://www.youtube.com/@BenjaminGottschalk"><img src="https://img.shields.io/badge/YouTube-@BenjaminGottschalk-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube" /></a>
-  <a href="mailto:benjgottschalk@gmail.com"><img src="https://img.shields.io/badge/Email-benjgottschalk%40gmail.com-555555?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:hello@bengottschalk.com"><img src="https://img.shields.io/badge/Email-hello%40bengottschalk.com-555555?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
@@ -14,7 +14,8 @@
 
 I build mobile apps with Flutter, automate test suites, and write high-volume Node.js backends. I studied computer science, cybersecurity and mathematics at Oregon State University, and security is where I'm happiest digging in.
 
-- 🚀 Currently building **[Competition Studio](http://competition.studio)**
+- 💼 Software developer at **Shadybrook Lumber Products**
+- 🚀 Working on a few side projects, including **[Competition Studio](http://competition.studio)**
 - 🔐 Open to collaborating on anything cybersecurity
 - 🧩 Former North American Record holder in Square-1
 
