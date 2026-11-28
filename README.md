@@ -49,7 +49,3 @@ I build mobile apps with Flutter, automate test suites, and write high-volume No
     <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BenGotts&layout=compact&langs_count=8&hide_border=true&theme=transparent&title_color=0891b2&text_color=24292f" alt="Top languages" />
   </picture>
 </p>
-
-### Support me
-
-<a href="https://www.ko-fi.com/bengottschalk"><img src="https://storage.ko-fi.com/cdn/kofi2.png?v=3" width="150" alt="Buy me a coffee on Ko-fi" /></a>
