@@ -22,7 +22,7 @@
 
 ### About me
 
-I'm a software developer at **Shadybrook Lumber Products**. Before that I freelanced for a few years, built high-volume Node.js APIs at Marchex, wrote test automation at Intel, and helped build a Flutter app at a startup. I studied computer science and math at Oregon State University.
+I'm a software developer at **Shadybrook Lumber Products**. Before that I freelanced for a few years, built high-volume Node.js APIs at Marchex, wrote test automation at Intel, and helped build a Flutter app at a startup. I have a B.S. in computer science from Oregon State University, with a cybersecurity focus and a minor in math.
 
 Away from work I compete in speedcubing and help run competitions as a WCA Delegate. I held the North American Record in Square-1, and the puzzle at the top is replaying that 4.75 single.
 
