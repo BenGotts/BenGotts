@@ -1,3 +1,12 @@
+<p align="center">
+  <a href="https://www.worldcubeassociation.org/persons/2016GOTT01">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/square-one-dark.webp" />
+      <img src="assets/square-one-light.webp" width="120" height="120" alt="A Square-1 solving itself, replaying my 4.75 North American Record single" />
+    </picture>
+  </a>
+</p>
+
 <h1 align="center">Hi, I'm Benjamin Gottschalk 👋</h1>
 <p align="center"><b>Software Developer</b> at Shadybrook Lumber Products</p>
 
@@ -8,16 +17,15 @@
   <a href="mailto:hello@bengottschalk.com"><img src="https://img.shields.io/badge/Email-hello%40bengottschalk.com-555555?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
----
+<img src="assets/stripe.svg" width="100%" height="4" alt="" />
 
 ### About me
 
 I build mobile apps with Flutter, automate test suites, and write high-volume Node.js backends. I studied computer science, cybersecurity and mathematics at Oregon State University, and security is where I'm happiest digging in.
 
-- 💼 Software developer at **Shadybrook Lumber Products**
 - 🚀 Working on a few side projects, including **[Competition Studio](http://competition.studio)**
 - 🔐 Open to collaborating on anything cybersecurity
-- 🧩 Former North American Record holder in Square-1
+- 🧩 Former Square-1 North American Record holder. The puzzle up top is replaying that 4.75 single ([WCA profile](https://www.worldcubeassociation.org/persons/2016GOTT01))
 
 ### Tech stack
 
