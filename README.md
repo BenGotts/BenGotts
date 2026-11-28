@@ -7,12 +7,13 @@
   </a>
 </p>
 
-<h1 align="center">Hi, I'm Benjamin Gottschalk 👋</h1>
-<p align="center"><b>Software Developer</b> at Shadybrook Lumber Products</p>
+<h1 align="center">Ben Gottschalk</h1>
+<p align="center">Software developer · competitive cuber · WCA Delegate</p>
 
 <p align="center">
-  <a href="http://www.bengottschalk.com"><img src="https://img.shields.io/badge/Website-bengottschalk.com-0891b2?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://www.bengottschalk.com"><img src="https://img.shields.io/badge/Website-bengottschalk.com-0051BA?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
   <a href="https://www.linkedin.com/in/benjgottschalk"><img src="https://img.shields.io/badge/LinkedIn-benjgottschalk-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.worldcubeassociation.org/persons/2016GOTT01"><img src="https://img.shields.io/badge/WCA-2016GOTT01-009E60?style=flat-square" alt="WCA profile" /></a>
   <a href="https://www.youtube.com/@BenjaminGottschalk"><img src="https://img.shields.io/badge/YouTube-@BenjaminGottschalk-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube" /></a>
   <a href="mailto:hello@bengottschalk.com"><img src="https://img.shields.io/badge/Email-hello%40bengottschalk.com-555555?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
@@ -21,28 +22,29 @@
 
 ### About me
 
-I build mobile apps with Flutter, automate test suites, and write high-volume Node.js backends. I studied computer science, cybersecurity and mathematics at Oregon State University, and security is where I'm happiest digging in.
+I'm a software developer at **Shadybrook Lumber Products**. Before that I freelanced for a few years, built high-volume Node.js APIs at Marchex, wrote test automation at Intel, and helped build a Flutter app at a startup. I studied computer science and math at Oregon State University.
 
-- 🚀 Working on a few side projects, including **[Competition Studio](http://competition.studio)**
-- 🔐 Open to collaborating on anything cybersecurity
-- 🧩 Former Square-1 North American Record holder. The puzzle up top is replaying that 4.75 single ([WCA profile](https://www.worldcubeassociation.org/persons/2016GOTT01))
+Away from work I compete in speedcubing and help run competitions as a WCA Delegate. I held the North American Record in Square-1, and the puzzle at the top is replaying that 4.75 single.
+
+**On the side:** cubing tools like [Competition Studio](https://competition.studio). My pinned repos have the rest.<br />
+**Always up for:** a cybersecurity project, if you want a collaborator.
 
 ### Tech stack
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,js,dart,cpp,c&theme=dark" />
-    <img src="https://skillicons.dev/icons?i=py,js,dart,cpp,c&theme=light" alt="Languages: Python, JavaScript, Dart, C++, C" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,py,dart,cpp,c&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=ts,js,py,dart,cpp,c&theme=light" alt="Languages: TypeScript, JavaScript, Python, Dart, C++, C" />
   </picture>
   <br />
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter,nodejs,express,react,nextjs,tailwind&theme=dark" />
-    <img src="https://skillicons.dev/icons?i=flutter,nodejs,express,react,nextjs,tailwind&theme=light" alt="Frameworks: Flutter, Node.js, Express, React, Next.js, Tailwind CSS" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs,react,tailwind,nodejs,express,flutter&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,nodejs,express,flutter&theme=light" alt="Frameworks: Next.js, React, Tailwind CSS, Node.js, Express, Flutter" />
   </picture>
   <br />
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=firebase,supabase,aws,gcp,git&theme=dark" />
-    <img src="https://skillicons.dev/icons?i=firebase,supabase,aws,gcp,git&theme=light" alt="Platforms: Firebase, Supabase, AWS, Google Cloud, Git" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=supabase,firebase,aws,gcp,git&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=supabase,firebase,aws,gcp,git&theme=light" alt="Platforms: Supabase, Firebase, AWS, Google Cloud, Git" />
   </picture>
 </p>
 
@@ -50,11 +52,11 @@ I build mobile apps with Flutter, automate test suites, and write high-volume No
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=BenGotts&show_icons=true&count_private=true&hide_border=true&theme=transparent&title_color=0891b2&icon_color=0891b2&text_color=c9d1d9" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=BenGotts&show_icons=true&count_private=true&hide_border=true&theme=transparent&title_color=0891b2&icon_color=0891b2&text_color=24292f" alt="BenGotts's GitHub stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=BenGotts&show_icons=true&count_private=true&hide_border=true&theme=transparent&title_color=009E60&icon_color=009E60&text_color=c9d1d9" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=BenGotts&show_icons=true&count_private=true&hide_border=true&theme=transparent&title_color=009E60&icon_color=009E60&text_color=24292f" alt="BenGotts's GitHub stats" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=BenGotts&layout=compact&langs_count=8&hide_border=true&theme=transparent&title_color=0891b2&text_color=c9d1d9" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BenGotts&layout=compact&langs_count=8&hide_border=true&theme=transparent&title_color=0891b2&text_color=24292f" alt="Top languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=BenGotts&layout=compact&langs_count=8&hide_border=true&theme=transparent&title_color=009E60&text_color=c9d1d9" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BenGotts&layout=compact&langs_count=8&hide_border=true&theme=transparent&title_color=009E60&text_color=24292f" alt="Top languages" />
   </picture>
 </p>
